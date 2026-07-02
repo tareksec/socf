@@ -1,0 +1,24 @@
+Act as an expert UI/UX Designer, Frontend Developer, and Tech Copywriter. I am upgrading my cybersecurity portfolio website (Theme: "Security-First Engineer"). The site is currently professional and uses a light theme, but it needs a structural, visual, and interactive upgrade to feel premium, highly impressive, and modern. 
+
+Please provide the necessary HTML/CSS structure, UI/UX logic, and written copy based on this comprehensive upgrade plan:
+
+1. Structure & Services Page Overhaul:
+- Write detailed copy for the "Services" page expanding on my 4 core capabilities: SOC, Web Deployment, SEO, and AI Agents. Detail the workflow, tools used, and final outcome for each.
+- Suggest a UI layout to directly link my "Field Work" (case studies) under these specific services.
+
+2. Premium Visuals & Aesthetics (Glass Effect & PNGs):
+- Apply a sleek Glassmorphism (glass effect) to the Services page cards/sections. They must have a modern frosted, semi-transparent look with background blur to perfectly match the homepage's premium aesthetic.
+- Replace all generic flat vector illustrations across the site with high-quality PNGs, custom modern stickers, and subtle, smooth GIFs (e.g., abstract cyber nodes, glowing tech elements).
+- Enhance the light theme: Add soft, light color-changing/shifting effects and subtle glowing hover states (e.g., on card borders) to make the UI pop without losing the clean layout.
+
+3. Micro-Interactions:
+- Add a "Live Dashboard" feel: Provide HTML/CSS for a pulsing/blinking green dot animation next to my "SYS // ACTIVE" and "MONITORING: ACTIVE" pill tags.
+- Interactive Stack Matrix: Upgrade the tooling section (Splunk, AWS, Python, etc.) into an interactive grid with icons. Hovering over a tool should trigger a sleek tooltip/pop-up explaining its role in my workflow.
+
+4. Trust Factors & Call-to-Action (CTA):
+- Draft 2 short, highly professional placeholder client testimonials aligning with my security metrics (e.g., 92% Vulns Closed).
+- Create a value-driven "Lead Magnet" CTA (e.g., "Request a Free Technical SEO Audit") to place alongside the primary "Hire Me" button.
+
+CRITICAL CONSTRAINTS (DO NOT IGNORE):
+- Do NOT suggest, implement, or focus on a Dark Mode. Keep the light, clean, glass-effect aesthetic.
+- Do NOT include any terminal, command-line, or typewriter text animations.
